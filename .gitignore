@@ -1,0 +1,15 @@
+# Build output
+dist/
+*.zip
+
+# Working files not part of the theme source
+brand-kit/
+career-templates/
+docs/manual-source/
+docs/*.pdf
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
