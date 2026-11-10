@@ -2,6 +2,9 @@
 
 All notable changes to this theme are documented here. Versions follow `MAJOR.MINOR.PATCH`.
 
+## 1.9.6
+- **Changed:** Credits page: replaced the builder's current-study details with a summary of the builder's work and research areas, and stated that the site was built for free, for the good of humanity.
+
 ## 1.9.5
 - **Added:** `[tl_sitemap]` shortcode. It renders the main menu and the website-information menu as a site map, and updates automatically when menus change.
 - **Added:** site-map styles.

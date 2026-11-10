@@ -36,8 +36,8 @@ To make a release:
 # 1. Bump the version in style.css and functions.php
 # 2. Add an entry to CHANGELOG.md
 ./scripts/build.sh                     # regenerates theme.min.css, writes dist/tasued-lis-<version>.zip
-git commit -am "Release 1.9.6"
-git tag v1.9.6
+git commit -am "Release 1.9.7"
+git tag v1.9.7
 ```
 
 ## Deployment

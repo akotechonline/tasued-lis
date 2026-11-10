@@ -4,6 +4,8 @@ A custom WordPress theme and content platform for the **Department of Library an
 
 **Live preview:** [akotech.org/lis](https://akotech.org/lis/)
 
+> Built **pro bono**: designed, developed and documented for free, for the good of humanity, as a contribution to the department.
+
 ![Home page](docs/screenshots/home.jpg)
 
 | | |
@@ -69,11 +71,11 @@ A custom WordPress theme and content platform for the **Department of Library an
 
 1. Build the package:
    ```bash
-   ./scripts/build.sh            # → dist/tasued-lis-1.9.5.zip
+   ./scripts/build.sh            # → dist/tasued-lis-1.9.6.zip
    ```
 2. Install it in WordPress: **Appearance → Themes → Add New → Upload Theme**. You can also use WP-CLI:
    ```bash
-   wp theme install dist/tasued-lis-1.9.5.zip --activate --force
+   wp theme install dist/tasued-lis-1.9.6.zip --activate --force
    ```
 3. Open **Appearance → TASUED LIS Setup**:
    1. Install Elementor.

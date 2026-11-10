@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'TL_VERSION', '1.9.5' );
+define( 'TL_VERSION', '1.9.6' );
 define( 'TL_DIR', get_template_directory() );
 define( 'TL_URI', get_template_directory_uri() );
 
